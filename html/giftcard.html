@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+<head>
+<title>e-PLAY智遊網數位銷售平台</title>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="https://image.mycard520.com/eplay/2015tw/styles/layout.css" type="text/css">
+<link href="https://image.mycard520.com/eplay/2015tw/styles/BreakingNews.css" rel='stylesheet' type='text/css' />
+<!--[if lt IE 9]><script src="https://image.mycard520.com/eplay/2015tw/scripts/html5shiv.js"></script><![endif]-->
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/jquery.min.js"></script>
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/jquery-ui.js"></script>
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/bootstrap.min.js"></script>
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/bootbox.js"></script>
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/demos.js"></script>
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/BreakingNews.js"></script>
+		<script>
+			$(function() {
+				var pull 		= $('#pull');
+					menu 		= $('nav ul');
+					menuHeight	= menu.height();
+				$(pull).on('click', function(e) {
+					e.preventDefault();
+					menu.slideToggle();
+				});
+				$(window).resize(function(){
+	        		var w = $(window).width();
+	        		if(w > 320 && menu.is(':hidden')) {
+	        			menu.removeAttr('style');
+	        		}
+	    		});
+			});
+			
+	$(document).ready(function(){
+		$("#breakingnews1").BreakingNews();
+		
+		$("#breakingnews2").BreakingNews({
+			background		:'#FFF',
+			title			:'公告訊息',
+			titlecolor		:'#FFF',
+			titlebgcolor	:'#99b433',
+			linkcolor		:'#1e7145',
+			linkhovercolor	:'#ee1111',
+			fonttextsize	:16,
+			isbold			:true,
+			border			:'solid 0px #099',
+			width			:'58%',
+			timer			:6000,
+			autoplay		:true,
+			effect			:'slide'
+				
+		});
+		
+
+	});	
+	
+		</script>
+</head>
+<body>
+<div class="wrapper row1">
+  <header id="header" class="clear">
+    <div id="hgroup">
+				<div class="logo">
+					<ul>
+						<li class="welcomemsg">歡迎使用e-PLAY智遊網數位銷售平台</li>
+						<li>帳號: edl2000 <span><a href="#">(登出)</a></span></li>
+						<li>額度: 23,456,789</li>
+					</ul>
+				</div>
+    </div>
+    <nav>
+		  		<div class="menu">
+					<ul class="nav" id="nav">
+					  <li><a href="index.html">系統公告</a></li>
+					  <li><a href="index.html">虛擬商品</a></li>
+					  <li><a href="index.html">補印功能</a></li>
+					  <li><a href="index.html">實體商品</a></li>
+					  <li><a href="index.html">實體取貨</a></li>
+					  <li><a href="index.html">實體訂單</a></li>
+					  <li><a href="index.html">結帳功能</a></li>
+					  <li><a href="index.html">報表功能</a></li>
+					  <li><a href="index.html">維護功能</a></li>
+					  <li class="hot"><a href="index.html">好康專區</a></li>
+					  <li><a href="index.html">禮物卡區</a></li>
+					  <div class="clear"></div>
+					</ul>
+				</div>		
+    </nav>
+				<div class="clear"> </div>
+				<div class="qsearch">
+					<form>
+						查詢: 
+						<label><input name="search" type="radio" class="black13" value="keyword" />關鍵字</label>
+						<label><input name="search" type="radio" class="black13" value="itemnumber" />商品代號</label>
+						<label><input name="textfield" type="text" class="black13" value="請輸入" size="18" /></label>
+						<label><input name="Submit33" type="button" class="black13" value="查詢" /></label>
+					</form>
+				</div>
+				<div class="BreakingNewsController easing" id="breakingnews2">
+					<div class="bn-title"></div>
+					<ul>
+						<li><a href="#">MyCard系列禮物卡即將銷售一空，請儘快把握最後時間！</a></li>
+						<li><a href="#">刀龍傳說專屬e-PLAY遊戲產品包即將上市！</a></li>
+						<li><a href="#">e-PLAY MyCard點數卡全面95折‧限時限量，售完為止！錯過就扼腕了。</a></li>
+						<li><a href="#">燦坤限量好禮三選一，買MyCard 1000點送刀龍傳說虛寶卡，再抽互動式智慧人工水桶一組。</a></li>
+					</ul>
+					<div class="bn-arrows"><span class="bn-arrows-left"></span><span class="bn-arrows-right"></span></div>	
+				</div>
+	
+  </header>
+</div>
+<!-- content -->
+<div class="wrapper row2">
+  <div id="container" class="clear">
+    <!-- content body -->
+    <!-- main content -->
+    <div id="content">
+	
+      <section id="category" class="last clear">
+			
+			
+				<div class="report_check">
+					<h3>禮物卡購買</h3>
+<div class="area750">
+
+<script type="text/javascript">
+
+$(function(){
+  //清除input序號
+  $(".posa-error").click(function(){
+    $("#scancode").val("");
+  });
+  //刪除序號
+  $(".pdel").click(function(){
+    $(this).parentsUntil("tbody").empty();
+  });
+  //全部取消
+  $(".palldel").click(function(){
+    $(".podell").empty();
+  });
+  //確定送出
+  $(".pok").click(function(){
+    alert("金額總計xxx元，確定交易嗎？");
+  });
+
+})
+// 選單
+$(function() {
+  $('#main-menu').smartmenus({
+      markCurrentItem: true
+    });
+});
+</script>
+
+          
+          <div class="posa-header">
+
+          </div>
+          <div class="posa-content">
+            <form>
+              <table class="posa-list">
+                <tr>
+                  <td>
+                  <input type="text" class="pi1 pocode" id="scancode">
+                  </td>
+                  <td>
+					<input name="" type="submit" class="pi1" value="檢查狀態">	<input name="" type="submit" class="pi1" value="確認購買">
+                  </td>
+                </tr>
+                <!-- 
+                <tr>
+                  <td colspan="2">
+                    <div class="posa-error">序號錯誤</div>
+                  </td>
+                </tr> -->
+              </table>
+
+              <table class="posa-list posa-listh podell">
+                <tr>
+                  <td>
+                  <p>MyCard 50點</p>
+                  <h3>ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFG</h3>
+                  </td>
+                  <td>
+                    <input name="" type="submit" class="pi1 pfl pdel" value="X">
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                  <p>MyCard 50點</p>
+                  <h3>ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFG</h3>
+                  </td>
+                  <td>
+                    <input name="" type="submit" class="pi1 pfl pdel" value="X">
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                  <p>MyCard 50點</p>
+                  <h3>ABCDEFGHIJKLMNOPQRSTUVWXYZABCDEFG</h3>
+                  </td>
+                  <td>
+                    <input name="" type="submit" class="pi1 pfl pdel" value="X">
+                  </td>
+                </tr>
+                </table>
+                <table class="posa-list">
+                <tr>
+                  <td class="pfl">
+                  <h3 id="pt2">總計：<b>3600</b>元</h3>
+                  </td>
+                </tr>
+                <tr>
+                  <td colspan="2">
+                  
+                  <input name="" type="reset" class="pi1 pfl palldel" value="全部取消">
+                  </td>
+                </tr>
+
+              </table>
+              
+            </form>
+          </div>
+        </div><!-- area750 -->
+	
+
+				</div>
+
+ 
+
+      </section>
+    </div>
+
+    <!-- / content body -->
+  </div>
+</div>
+<!-- Footer -->
+<div class="wrapper row3">
+  <footer id="footer" class="clear">
+    <p class="fl_left">Copyright &copy; 2015 - All Rights Reserved - 智冠科技股份有限公司</p>
+    <p class="fl_right"></p>
+  </footer>
+</div>
+</body>
+</html>

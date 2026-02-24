@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+<head>
+<title>e-PLAY智遊網數位銷售平台</title>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="https://image.mycard520.com/eplay/2015tw/styles/layout.css" type="text/css">
+<link href="https://image.mycard520.com/eplay/2015tw/styles/BreakingNews.css" rel='stylesheet' type='text/css' />
+<!--[if lt IE 9]><script src="https://image.mycard520.com/eplay/2015tw/scripts/html5shiv.js"></script><![endif]-->
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/jquery.min.js"></script>
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/jquery-ui.js"></script>
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/bootstrap.min.js"></script>
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/bootbox.js"></script>
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/demos.js"></script>
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/BreakingNews.js"></script>
+		<script>
+			$(function() {
+				var pull 		= $('#pull');
+					menu 		= $('nav ul');
+					menuHeight	= menu.height();
+				$(pull).on('click', function(e) {
+					e.preventDefault();
+					menu.slideToggle();
+				});
+				$(window).resize(function(){
+	        		var w = $(window).width();
+	        		if(w > 320 && menu.is(':hidden')) {
+	        			menu.removeAttr('style');
+	        		}
+	    		});
+			});
+			
+	$(document).ready(function(){
+		$("#breakingnews1").BreakingNews();
+		
+		$("#breakingnews2").BreakingNews({
+			background		:'#FFF',
+			title			:'公告訊息',
+			titlecolor		:'#FFF',
+			titlebgcolor	:'#99b433',
+			linkcolor		:'#1e7145',
+			linkhovercolor	:'#ee1111',
+			fonttextsize	:16,
+			isbold			:true,
+			border			:'solid 0px #099',
+			width			:'58%',
+			timer			:6000,
+			autoplay		:true,
+			effect			:'slide'
+				
+		});
+		
+
+	});	
+	
+		</script>
+</head>
+<body>
+<div class="wrapper row1">
+  <header id="header" class="clear">
+    <div id="hgroup">
+				<div class="login-logo">
+
+				</div>
+
+				<div class="clear"> </div>
+
+	
+  </header>
+</div>
+<!-- content -->
+<div class="wrapper row2">
+  <div id="container" class="clear">
+    <!-- content body -->
+    <!-- main content -->
+    <div id="content">
+
+			
+		   <div class="note">
+				<ul class="notice-list">
+					<h3>訊息提示</h3>
+					<li>錯誤代碼: ABCD123426790123</li>
+					<li>錯誤訊息: 阿舅系統錯誤啊，只能顯示壞掉的畫面了。</li>
+
+				</ul>
+		   </div>
+		   
+		   </div>
+		   <div class="clearfix"> </div>
+
+	
+	
+    </div>
+
+    <!-- / content body -->
+  </div>
+</div>
+<!-- Footer -->
+<div class="wrapper row3">
+  <footer id="footer" class="clear">
+    <p class="fl_left">Copyright &copy; 2015 - All Rights Reserved - 智冠科技股份有限公司</p>
+    <p class="fl_right"></p>
+  </footer>
+</div>
+</body>
+</html>

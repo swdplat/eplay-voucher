@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+<head>
+<title>e-PLAY智遊網數位銷售平台</title>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="https://image.mycard520.com/eplay/2015tw/styles/layout.css" type="text/css">
+<link href="https://image.mycard520.com/eplay/2015tw/styles/BreakingNews.css" rel='stylesheet' type='text/css' />
+<!--[if lt IE 9]><script src="https://image.mycard520.com/eplay/2015tw/scripts/html5shiv.js"></script><![endif]-->
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/jquery.min.js"></script>
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/jquery-ui.js"></script>
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/bootstrap.min.js"></script>
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/bootbox.js"></script>
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/demos.js"></script>
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/BreakingNews.js"></script>
+		<script>
+			$(function() {
+				var pull 		= $('#pull');
+					menu 		= $('nav ul');
+					menuHeight	= menu.height();
+				$(pull).on('click', function(e) {
+					e.preventDefault();
+					menu.slideToggle();
+				});
+				$(window).resize(function(){
+	        		var w = $(window).width();
+	        		if(w > 320 && menu.is(':hidden')) {
+	        			menu.removeAttr('style');
+	        		}
+	    		});
+			});
+			
+	$(document).ready(function(){
+		$("#breakingnews1").BreakingNews();
+		
+		$("#breakingnews2").BreakingNews({
+			background		:'#FFF',
+			title			:'公告訊息',
+			titlecolor		:'#FFF',
+			titlebgcolor	:'#99b433',
+			linkcolor		:'#1e7145',
+			linkhovercolor	:'#ee1111',
+			fonttextsize	:16,
+			isbold			:true,
+			border			:'solid 0px #099',
+			width			:'58%',
+			timer			:6000,
+			autoplay		:true,
+			effect			:'slide'
+				
+		});
+		
+
+	});	
+	
+		</script>
+</head>
+<body>
+<div class="wrapper row1">
+  <header id="header" class="clear">
+    <div id="hgroup">
+				<div class="logo">
+					<ul>
+						<li class="welcomemsg">歡迎使用e-PLAY智遊網數位銷售平台</li>
+						<li>帳號: edl2000 <span><a href="#">(登出)</a></span></li>
+						<li>額度: 23,456,789</li>
+					</ul>
+				</div>
+    </div>
+    <nav>
+		  		<div class="menu">
+					<ul class="nav" id="nav">
+					  <li><a href="index.html">系統公告</a></li>
+					  <li><a href="index.html">虛擬商品</a></li>
+					  <li><a href="index.html">補印功能</a></li>
+					  <li><a href="index.html">實體商品</a></li>
+					  <li><a href="index.html">實體取貨</a></li>
+					  <li><a href="index.html">實體訂單</a></li>
+					  <li><a href="index.html">結帳功能</a></li>
+					  <li><a href="index.html">報表功能</a></li>
+					  <li><a href="index.html">維護功能</a></li>
+					  <li class="hot"><a href="index.html">好康專區</a></li>
+					  <li><a href="index.html">禮物卡區</a></li>
+					  <div class="clear"></div>
+					</ul>
+				</div>		
+    </nav>
+				<div class="clear"> </div>
+				<div class="qsearch">
+					<form>
+						查詢: 
+						<label><input name="search" type="radio" class="black13" value="keyword" />關鍵字</label>
+						<label><input name="search" type="radio" class="black13" value="itemnumber" />商品代號</label>
+						<label><input name="textfield" type="text" class="black13" value="請輸入" size="18" /></label>
+						<label><input name="Submit33" type="button" class="black13" value="查詢" /></label>
+					</form>
+				</div>
+				<div class="BreakingNewsController easing" id="breakingnews2">
+					<div class="bn-title"></div>
+					<ul>
+						<li><a href="#">MyCard系列禮物卡即將銷售一空，請儘快把握最後時間！</a></li>
+						<li><a href="#">刀龍傳說專屬e-PLAY遊戲產品包即將上市！</a></li>
+						<li><a href="#">e-PLAY MyCard點數卡全面95折‧限時限量，售完為止！錯過就扼腕了。</a></li>
+						<li><a href="#">燦坤限量好禮三選一，買MyCard 1000點送刀龍傳說虛寶卡，再抽互動式智慧人工水桶一組。</a></li>
+					</ul>
+					<div class="bn-arrows"><span class="bn-arrows-left"></span><span class="bn-arrows-right"></span></div>	
+				</div>
+	
+  </header>
+</div>
+<!-- content -->
+<div class="wrapper row2">
+  <div id="container" class="clear">
+    <!-- content body -->
+    <!-- main content -->
+    <div id="content">
+	
+			<ul class="category-list">
+				<li><a href="#">帳號維護</a></li>
+				<li><a href="#">分店額度維護</a></li>
+				<li><a href="#">分店維護</a></li>
+			</ul>
+	
+      <section id="category" class="last clear">
+			
+			
+				<div class="report_check">
+					<h3>分店額度維護</h3>
+
+
+		<div class="sub-store-setting">
+
+			<form action="#" id="searchform">
+				<fieldset>
+					<label>快速查詢&nbsp; </label><input type="text" name="search" value="" id="id_search_list" /> 目前分店分配總額度: <input type="text" id="total" value="1000000" readonly />
+				</fieldset>
+			</form>
+
+
+			<form action="#" id="updateform">	
+				<ul class="sub-store-title">
+					<li class="sub-name">分店名稱<br /><br /></li>
+					<li class="sub-credit_percent">分店額度百分比<br /> <input type="text" name="credit" value="" id="percent_all" size="3"  /> <input type="button" name="submit" value="套用" size="10" /></li>
+					<li class="sub-credit">分店額度<br /> <input type="text" name="credit" value="" id="credit_all" size="3"  /> <input type="button" name="submit" value="套用" size="10" /></li>		
+					<li class="sub-credit_left">分店剩餘額度<br /><br /></li>					
+					<li class="sub-boss">重置<br /> <input type="button" name="submit" value="全部重置" size="10" /></li>
+				</ul>			
+
+				<ul class="sub-store">
+					<li class="sub-name">燦坤3C北投店</li>
+					<li class="sub-credit_percent"><input type="text" name="credit" value="90" id="percent1" size="10" onkeyup="getValueCredit(1)" />%</li>
+					<li class="sub-credit"><input type="text" name="credit" value="900000" id="credit1" size="10" onkeyup="getValuePercent(1)" /></li>		
+					<li class="sub-credit_left">49800</li>					
+					<li class="sub-boss"><input type="button" name="submit" value="分店額度重置" size="10" /></li>						
+				</ul>
+
+				<ul class="sub-store">
+					<li class="sub-name">燦坤3C士林店</li>
+					<li class="sub-credit_percent"><input type="text" name="credit" value="90" id="percent2" size="10" onkeyup="getValueCredit(2)" />%</li>
+					<li class="sub-credit"><input type="text" name="credit" value="900000" id="credit2" size="10" onkeyup="getValuePercent(2)" /></li>		
+					<li class="sub-credit_left">149800</li>					
+					<li class="sub-boss"><input type="button" name="submit" value="分店額度重置" size="10" /></li>					
+				</ul>
+				
+				<ul class="sub-store">
+					<li class="sub-name">燦坤3C大同店</li>
+					<li class="sub-credit_percent"><input type="text" name="credit" value="90" id="percent3" size="10" onkeyup="getValueCredit(3)" />%</li>
+					<li class="sub-credit"><input type="text" name="credit" value="900000" id="credit3" size="10" onkeyup="getValuePercent(3)" /></li>	
+					<li class="sub-credit_left">9999</li>					
+					<li class="sub-boss"><input type="button" name="submit" value="分店額度重置" size="10" /></li>					
+				</ul>
+
+				<ul class="sub-store">
+					<li class="sub-name">燦坤3C站前旗艦店</li>
+					<li class="sub-credit_percent"><input type="text" name="credit" value="90" id="percent4" size="10" onkeyup="getValueCredit(4)" />%</li>
+					<li class="sub-credit"><input type="text" name="credit" value="900000" id="credit4" size="10" onkeyup="getValuePercent(4)" /></li>		
+					<li class="sub-credit_left">787878</li>					
+					<li class="sub-boss"><input type="button" name="submit" value="分店額度重置" size="10" /></li>						
+				</ul>
+				
+
+				<ul class="sub-store">
+					<li class="sub-name">燦坤3C士林店</li>
+					<li class="sub-credit_percent"><input type="text" name="credit" value="90" id="percent5" size="10" onkeyup="getValueCredit(5)" />%</li>
+					<li class="sub-credit"><input type="text" name="credit" value="900000" id="credit5" size="10" onkeyup="getValuePercent(5)" /></li>	
+					<li class="sub-credit_left">149800</li>					
+					<li class="sub-boss"><input type="button" name="submit" value="分店額度重置" size="10" /></li>				
+				</ul>
+				
+				<ul class="sub-store">
+					<li class="sub-name">燦坤3C大同店</li>
+					<li class="sub-credit_percent"><input type="text" name="credit" value="90" id="percent6" size="10" onkeyup="getValueCredit(6)" />%</li>
+					<li class="sub-credit"><input type="text" name="credit" value="900000" id="credit6" size="10" onkeyup="getValuePercent(6)" /></li>		
+					<li class="sub-credit_left">9999</li>					
+					<li class="sub-boss"><input type="button" name="submit" value="分店額度重置" size="10" /></li>						
+				</ul>
+
+				<ul class="sub-store">
+					<li class="sub-name">燦坤3C站前旗艦店</li>
+					<li class="sub-credit_percent"><input type="text" name="credit" value="90" id="percent7" size="10" onkeyup="getValueCredit(7)" />%</li>
+					<li class="sub-credit"><input type="text" name="credit" value="900000" id="credit7" size="10" onkeyup="getValuePercent(7)" /></li>			
+					<li class="sub-credit_left">787878</li>					
+					<li class="sub-boss"><input type="button" name="submit" value="分店額度重置" size="10" /></li>					
+				</ul>
+
+
+				<ul class="sub-store">
+					<li class="sub-name">燦坤3C士林店</li>
+					<li class="sub-credit_percent"><input type="text" name="credit" value="90" id="percent8" size="10" onkeyup="getValueCredit(8)" />%</li>
+					<li class="sub-credit"><input type="text" name="credit" value="900000" id="credit8" size="10" onkeyup="getValuePercent(8)" /></li>		
+					<li class="sub-credit_left">149800</li>					
+					<li class="sub-boss"><input type="button" name="submit" value="分店額度重置" size="10" /></li>					
+				</ul>
+				
+				<ul class="sub-store">
+					<li class="sub-name">燦坤3C大同店</li>
+					<li class="sub-credit_percent"><input type="text" name="credit" value="90" id="percent9" size="10" onkeyup="getValueCredit(9)" />%</li>
+					<li class="sub-credit"><input type="text" name="credit" value="900000" id="credit9" size="10" onkeyup="getValuePercent(9)" /></li>		
+					<li class="sub-credit_left">9999</li>					
+					<li class="sub-boss"><input type="button" name="submit" value="分店額度重置" size="10" /></li>					
+				</ul>
+
+				<ul class="sub-store">
+					<li class="sub-name">燦坤3C站前旗艦店</li>
+					<li class="sub-credit_percent"><input type="text" name="credit" value="90" id="percent10" size="10" onkeyup="getValueCredit(10)" />%</li>
+					<li class="sub-credit"><input type="text" name="credit" value="900000" id="credit10" size="10" onkeyup="getValuePercent(10)" /></li>		
+					<li class="sub-credit_left">787878</li>					
+					<li class="sub-boss"><input type="button" name="submit" value="分店額度重置" size="10" /></li>					
+				</ul>
+
+
+				<ul class="sub-store">
+					<li class="sub-name">燦坤3C士林店</li>
+					<li class="sub-credit_percent"><input type="text" name="credit" value="90" id="percent11" size="10" onkeyup="getValueCredit(11)" />%</li>
+					<li class="sub-credit"><input type="text" name="credit" value="900000" id="credit11" size="10" onkeyup="getValuePercent(11)" /></li>			
+					<li class="sub-credit_left">149800</li>					
+					<li class="sub-boss"><input type="button" name="submit" value="分店額度重置" size="10" /></li>					
+				</ul>
+				
+				<ul class="sub-store">
+					<li class="sub-name">燦坤3C大同店</li>
+					<li class="sub-credit_percent"><input type="text" name="credit" value="90" id="percent12" size="10" onkeyup="getValueCredit(12)" />%</li>
+					<li class="sub-credit">
+					  <input type="text" name="credit2" value="900000" id="credit12" size="10" onkeyup="getValuePercent(12)" />
+					</li>
+					<li class="sub-credit_left">9999</li>					
+					<li class="sub-boss"><input type="button" name="submit" value="分店額度重置" size="10" /></li>						
+				</ul>
+
+				<ul class="sub-store">
+					<li class="sub-name">燦坤3C士林店</li>
+					<li class="sub-credit_percent"><input type="text" name="credit" value="90" id="percent13" size="10" onkeyup="getValueCredit(13)" />%</li>
+					<li class="sub-credit"><input type="text" name="credit" value="900000" id="credit13" size="10" onkeyup="getValuePercent(13)" /></li>			
+					<li class="sub-credit_left">149800</li>					
+					<li class="sub-boss"><input type="button" name="submit" value="分店額度重置" size="10" /></li>					
+				</ul>
+				
+				<ul class="sub-store">
+					<li class="sub-name">燦坤3C大同店</li>
+					<li class="sub-credit_percent"><input type="text" name="credit" value="90" id="percent14" size="10" onkeyup="getValueCredit(14)" />%</li>
+					<li class="sub-credit"><input type="text" name="credit" value="900000" id="credit14" size="10" onkeyup="getValuePercent(14)" /></li>	
+					<li class="sub-credit_left">9999</li>					
+					<li class="sub-boss"><input type="button" name="submit" value="分店額度重置" size="10" /></li>						
+				</ul>				
+				
+				<ul class="sub-store">
+					<li class="sub-name">燦坤3C站前旗艦店</li>
+					<li class="sub-credit_percent"><input type="text" name="credit" value="90" id="percent15" size="10" onkeyup="getValueCredit(15)" />%</li>
+					<li class="sub-credit"><input type="text" name="credit" value="900000" id="credit15" size="10" onkeyup="getValuePercent(15)" /></li>
+					<li class="sub-credit_left">787878</li>					
+					<li class="sub-boss"><input type="button" name="submit" value="分店額度重置" size="10" /></li>						
+				</ul>				
+				
+				<ul class="sub-store-title">
+					<li class="sub-update"><input type="button" name="submit" value="更新資料" size="10" /></li>
+				</ul>	
+			</form>
+			
+
+				
+		</div>
+	
+	  			<div class="clearfix"> </div>
+				<div class="pagebar">
+					<a href="#" >第一頁</a> <a href="#" >上一頁</a> 
+					<span class="gary12">|</span> 
+					<span class="pageList"><a href="#">15</a> <a href="#">16</a> <a href="#">17</a> <a href="#">18</a> <a href="#">19</a> <a href="#">20</a></span>
+					<span class="break">21</span>
+					<span class="gary12">|</span>
+					<a href="#" >下一頁</a> <a href="#" >最終頁</a>
+				</div>
+
+				</div>
+			<script src="scripts/jquery.quicksearch.js"></script>
+            <script type="text/javascript">
+                $(function () {
+
+                    var qs = $('input#id_search_list').quicksearch('.sub-store');
+
+                    $.ajax({
+                        'url': 'example.json',
+                        'type': 'GET',
+                        'dataType': 'json',
+                        'success': function (data) {
+                            for (i in data['list_items']) {
+                                $('.sub-store').append('' + data['list_items'][i] + '');
+                            }
+                            qs.cache();
+                        }
+                    });
+
+                });
+
+
+                function getValueCredit(xxx) {
+
+                    var percent = parseFloat(xxx.value);
+                    var par = xxx.parentElement || xxx.parentNode;
+
+                    var total = document.getElementById("ctl00_ContentPlaceHolder1_total").innerText;
+                    var credit = parseFloat(xxx.value);
+
+                    var tbC1 = par.nextSibling.getElementsByTagName("input")[0];
+
+
+                    //				 if(percent=="")return;
+                    if (percent < 0 || percent > 100) {
+                        alert("超過百分比範圍")
+                        tbC1.value = 0
+                        xxx.value = 0
+                    } else if (percent == "") {
+                        tbC1.value = 0
+                        xxx.value = 0
+                    }
+                    else {
+                        tbC1.value = (parseInt(percent, 10) * parseInt(total, 10) / 100).toFixed(0);
+
+                    }
+
+
+                }
+
+                function getValuePercent(yyy) {
+
+                    var percent = parseFloat(yyy.value);
+                    var par = yyy.parentElement || yyy.parentNode;
+
+                    var total = document.getElementById("ctl00_ContentPlaceHolder1_total").innerText;
+                    var credit = parseFloat(yyy.value);
+
+                    var tbC1 = par.previousSibling.getElementsByTagName("input")[0];
+
+
+                    //                 if(credit=="")return;
+
+                    if (percent == "") {
+                        tbC1.value = 0
+                        yyy.value = 0
+                    }
+                    else {
+                        if ((parseInt(credit, 10) / parseInt(total, 10) * 100) <= 100 && (parseInt(credit, 10) / parseInt(total, 10) * 100) >= 0) {
+                            tbC1.value = (parseInt(credit, 10) / parseInt(total, 10) * 100).toFixed(0);
+                        }
+                        else {
+                            alert("超過100%")
+                            tbC1.value = 0
+                            yyy.value = 0
+                        }
+                    }
+                }		
+			
+            </script>
+
+ 
+
+      </section>
+    </div>
+
+    <!-- / content body -->
+  </div>
+</div>
+<!-- Footer -->
+<div class="wrapper row3">
+  <footer id="footer" class="clear">
+    <p class="fl_left">Copyright &copy; 2015 - All Rights Reserved - 智冠科技股份有限公司</p>
+    <p class="fl_right"></p>
+  </footer>
+</div>
+</body>
+</html>

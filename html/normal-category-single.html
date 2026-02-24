@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-TW" dir="ltr">
+<head>
+<title>e-PLAY智遊網數位銷售平台</title>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="https://image.mycard520.com/eplay/2015tw/styles/layout.css" type="text/css">
+<link href="https://image.mycard520.com/eplay/2015tw/styles/BreakingNews.css" rel='stylesheet' type='text/css' />
+<!--[if lt IE 9]><script src="https://image.mycard520.com/eplay/2015tw/scripts/html5shiv.js"></script><![endif]-->
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/jquery.min.js"></script>
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/jquery-ui.js"></script>
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/bootstrap.min.js"></script>
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/bootbox.js"></script>
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/demos.js"></script>
+<script src="https://image.mycard520.com/eplay/2015tw/scripts/BreakingNews.js"></script>
+		<script>
+			$(function() {
+				var pull 		= $('#pull');
+					menu 		= $('nav ul');
+					menuHeight	= menu.height();
+				$(pull).on('click', function(e) {
+					e.preventDefault();
+					menu.slideToggle();
+				});
+				$(window).resize(function(){
+	        		var w = $(window).width();
+	        		if(w > 320 && menu.is(':hidden')) {
+	        			menu.removeAttr('style');
+	        		}
+	    		});
+			});
+			
+	$(document).ready(function(){
+		$("#breakingnews1").BreakingNews();
+		
+		$("#breakingnews2").BreakingNews({
+			background		:'#FFF',
+			title			:'公告訊息',
+			titlecolor		:'#FFF',
+			titlebgcolor	:'#99b433',
+			linkcolor		:'#1e7145',
+			linkhovercolor	:'#ee1111',
+			fonttextsize	:16,
+			isbold			:true,
+			border			:'solid 0px #099',
+			width			:'58%',
+			timer			:6000,
+			autoplay		:true,
+			effect			:'slide'
+				
+		});
+		
+
+	});	
+	
+		</script>
+</head>
+<body>
+<div class="wrapper row1">
+  <header id="header" class="clear">
+    <div id="hgroup">
+				<div class="logo">
+					<ul>
+						<li class="welcomemsg">歡迎使用e-PLAY智遊網數位銷售平台</li>
+						<li>帳號: edl2000 <span><a href="#">(登出)</a></span></li>
+						<li>額度: 23,456,789</li>
+					</ul>
+				</div>
+    </div>
+    <nav>
+		  		<div class="menu">
+					<ul class="nav" id="nav">
+					  <li><a href="index.html">系統公告</a></li>
+					  <li><a href="index.html">虛擬商品</a></li>
+					  <li><a href="index.html">補印功能</a></li>
+					  <li><a href="index.html">實體商品</a></li>
+					  <li><a href="index.html">實體取貨</a></li>
+					  <li><a href="index.html">實體訂單</a></li>
+					  <li><a href="index.html">結帳功能</a></li>
+					  <li><a href="index.html">報表功能</a></li>
+					  <li><a href="index.html">維護功能</a></li>
+					  <li class="hot"><a href="index.html">好康專區</a></li>
+					  <li><a href="index.html">禮物卡區</a></li>
+					  <div class="clear"></div>
+					</ul>
+				</div>		
+    </nav>
+				<div class="clear"> </div>
+				<div class="qsearch">
+					<form id="search">
+						查詢: 
+						<label><input name="search" type="radio" class="black13" value="keyword" />關鍵字</label>
+						<label><input name="search" type="radio" class="black13" value="itemnumber" />商品代號</label>
+						<label><input name="textfield" type="text" class="black13" value="請輸入" size="18" /></label>
+						<label><input name="Submit33" type="button" class="black13" value="查詢" /></label>
+					</form>
+				</div>
+				<div class="BreakingNewsController easing" id="breakingnews2">
+					<div class="bn-title"></div>
+					<ul>
+						<li><a href="#">MyCard系列禮物卡即將銷售一空，請儘快把握最後時間！</a></li>
+						<li><a href="#">刀龍傳說專屬e-PLAY遊戲產品包即將上市！</a></li>
+						<li><a href="#">e-PLAY MyCard點數卡全面95折‧限時限量，售完為止！錯過就扼腕了。</a></li>
+						<li><a href="#">燦坤限量好禮三選一，買MyCard 1000點送刀龍傳說虛寶卡，再抽互動式智慧人工水桶一組。</a></li>
+					</ul>
+					<div class="bn-arrows"><span class="bn-arrows-left"></span><span class="bn-arrows-right"></span></div>	
+				</div>
+	
+  </header>
+</div>
+<!-- content -->
+<div class="wrapper row2">
+  <div id="container" class="clear">
+    <!-- content body -->
+    <!-- main content -->
+    <div id="content">
+	
+			<ul class="category-list">
+				<li><a href="#">遊戲點數卡</a></li>
+				<li><a href="#">新品發燒區</a></li>
+				<li><a href="#">線上產品包</a></li>
+				<li><a href="#">數位板單機遊戲區</a></li>
+				<li><a href="#">電信卡</a></li>
+				<li><a href="#">限制級專區</a></li>
+				<li><a href="#">工具軟體</a></li>
+				<li><a href="#">免費區</a></li>
+			</ul>
+	
+      <section id="category" class="last clear getprice">
+			<div class="product_print">
+				<ul class="print_info">
+					<li>目前購買數量: 
+					<select class="item-amount">
+						<option>1</option>
+						<option>2</option>
+						<option>3</option>
+						<option>4</option>
+						<option>5</option>
+					</select>
+					</li>
+					<li>目前購買金額: <span>1234元</span></li>
+				</ul>
+
+				
+				<div class="clear"></div>
+				
+				<div class="order_info">
+				<form id="place_order">
+					<ul>
+						<h4>請選擇出貨方式，並輸入購買者基本資料</h4>
+						<li>出貨方式: 
+							<select class="storecheck">
+							<option>到店取貨</option>
+							</select>
+						</li>
+						<li>姓名(選填) <input name="textfield" type="text" class="black13" value="請輸入" size="18" /></li>
+						<li>行動電話 <input name="textfield" type="text" class="black13" value="請輸入" size="18" /></li>
+						<li><a href="#" data-bb="custom_form" >確認購買</a></li>
+					</ul>
+				</form>
+				</div>
+				
+			</div>
+				
+			<div class="product_info">
+				<div class="product_pic"><img src="https://image.mycard520.com/eplay/2015tw/images/item.jpg" class="img-responsive" alt=""/></div>
+				<div class="test_desc"><h4><a href="#">商品: 賣不出去的商品A</a></h4></div>
+				<div class="test_price">售價: 1000元</div>
+				<div class="test_barcode">商業條碼: 812315851234567890</div>
+				<div class="test_content">商品介紹：<br />
+ 1.請注意，此卡僅限直接儲值至facebook平台中之facebook幣，facebook幣可配合之遊戲係依據facebook平台規定，故若您所玩的臉書遊戲並不適用facebook幣兌換，請在尚未儲值成功前向原購買店家退貨，並改買MyCard卡儲值卡(未標示facebook指定卡)。
+<br>2.MyCard facebook指定卡可兌換之facebook幣數量將依匯率波動而有所不同。
+<br>3.MyCard facebook指定卡儲值網址：http://apps.facebook.com/mycardpoints/ 。
+<br>4.如有疑問請至(教學流程)查詢或利用MyCard官方網站(客服中心)反映。MyCard官方網站：http://www.mycard520.com.tw/
+<br>本點數(卡)內容表彰之金額,已經中國信託商業銀行提供自購買日起算一年之足額履約保證本點數(卡)經儲值、兌換或保證期間屆滿後自動解除；本點數（卡）經保證期間更換金融機構者,由更換後之金融機構接續提供履約保證
+
+				</div>
+			</div>
+			
+			
+
+
+      </section>
+    </div>
+
+    <!-- / content body -->
+  </div>
+</div>
+<!-- Footer -->
+<div class="wrapper row3">
+  <footer id="footer" class="clear">
+    <p class="fl_left">Copyright &copy; 2015 - All Rights Reserved - 智冠科技股份有限公司</p>
+    <p class="fl_right"></p>
+  </footer>
+</div>
+</body>
+</html>
